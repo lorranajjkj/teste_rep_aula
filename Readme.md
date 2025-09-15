@@ -4,4 +4,4 @@
 - Adiciona uma modificação 'git add <algo>'
 - Adiciona todas as modificações 'git add .'
 - Mostra o estado do repositório 'git status'
-aaaaa
+- Da o commit no repositório 'git commit -m "mensagem"'
